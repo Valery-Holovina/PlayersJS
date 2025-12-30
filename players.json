@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Aragorn",
+    "level": 12,
+    "class": "Warrior",
+    "skills": ["Leadership", "Swordsmanship", "Tracking"],
+    "stats": { "strength": 85, "agility": 60, "intelligence": 70 },
+    "image": "https://media.craiyon.com/2025-09-24/fH2ikf56QG2HpqOjFI2NcQ.webp"
+  },
+  {
+    "id": 2,
+    "name": "Legolas",
+    "level": 10,
+    "class": "Archer",
+    "skills": ["Archery", "Agility", "Sight"],
+    "stats": { "strength": 60, "agility": 95, "intelligence": 75 },
+    "image": "https://media.craiyon.com/2025-09-23/1nvP9jLVTeuHMyJ9eqMtgw.webp"
+  },
+  {
+    "id": 3,
+    "name": "Gandalf",
+    "level": 15,
+    "class": "Mage",
+    "skills": ["Magic", "Wisdom", "Fireworks"],
+    "stats": { "strength": 50, "agility": 55, "intelligence": 100 },
+    "image": "https://www.incrediblesnaps.com/wp-content/uploads/2013/06/35-Stunning-Fantasy-Creatures-34.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Gimli",
+    "level": 9,
+    "class": "Warrior",
+    "skills": ["Axe Fighting", "Stamina", "Mining"],
+    "stats": { "strength": 80, "agility": 45, "intelligence": 60 },
+    "image": "https://t3.ftcdn.net/jpg/09/18/81/58/360_F_918815873_dp9WQvBPFi6PYNuCgsgcG6ypYOqxSbib.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Eowyn",
+    "level": 11,
+    "class": "Knight",
+    "skills": ["Swordsmanship", "Courage", "Leadership"],
+    "stats": { "strength": 75, "agility": 65, "intelligence": 80 },
+    "image": "https://heathermhart.com/cdn/shop/files/wolpertinger.jpg?v=1711918334&width=1946"
+  },
+  {
+    "id": 6,
+    "name": "Frodo",
+    "level": 7,
+    "class": "Rogue",
+    "skills": ["Stealth", "Luck", "Courage"],
+    "stats": { "strength": 40, "agility": 80, "intelligence": 65 },
+    "image": "https://img.freepik.com/premium-photo/dragon-artwork-collection-full-majestic-vibe-scenic-scene-mythical-creatures-lover_563241-8984.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Saruman",
+    "level": 14,
+    "class": "Mage",
+    "skills": ["Magic", "Deception", "Darkness"],
+    "stats": { "strength": 45, "agility": 50, "intelligence": 95 },
+    "image": "https://creator.nightcafe.studio/jobs/kWJYpZdMpx2ANbUK8XEg/kWJYpZdMpx2ANbUK8XEg--1--m17g0.jpg"
+  }
+]
